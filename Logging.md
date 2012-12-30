@@ -3,7 +3,7 @@
 ```clojure
 (:require [cljminecraft.logging :as log])
 ```
-Source: [logging.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/logging.clj)
+Source: [logging.clj](blob/master/src/cljminecraft/logging.clj)
 
 These are simply a collection of logging macros, `info`, `warn`, `bug` and `debug` that your plugin can use to output to the CraftBukkit console. Notice that the message and arguments are passed implicitly through `(format)`, so that you can use :
 
