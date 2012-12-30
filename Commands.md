@@ -3,7 +3,7 @@
 ```clojure
 (:require [cljminecraft.commands :as cmd])
 ```
-Source: [commands.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/comands.clj)
+Source: [commands.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/commands.clj)
 
 ## Description
 
