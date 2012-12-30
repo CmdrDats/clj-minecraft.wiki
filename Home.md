@@ -2,9 +2,9 @@ Welcome to the cljminecraft wiki,
 
 Make your way to :
 
- - [Logging](Logging), [logging.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/logging.clj)
- - [Commands](Commands), [commands.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/commands.clj)
- - [Event handling](Event handling), [events.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/events.clj)
+ - [wiki/Logging](Logging), [logging.clj](blob/master/src/cljminecraft/logging.clj)
+ - [wiki/Commands](Commands), [commands.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/commands.clj)
+ - [wiki/Event handling](Event handling), [events.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/events.clj)
  - [World Generation](World Generation), [blocks.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/blocks.clj)
  - [Bukkit Utilities](Bukkit Utilities), [bukkit.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/bukkit.clj)
  - [Recipe management](Recipe management), [recipes.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/recipes.clj)
