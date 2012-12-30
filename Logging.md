@@ -1,6 +1,4 @@
-# Logging
-
-[logging.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/logging.clj)
+# Logging [logging.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/logging.clj)
 
 ```clojure
 (:require [cljminecraft.logging :as log])
