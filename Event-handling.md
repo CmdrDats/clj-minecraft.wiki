@@ -5,7 +5,7 @@
 ```
 Source: [events.clj](https://github.com/CmdrDats/clj-minecraft/blob/master/src/cljminecraft/events.clj)
 
-Bukkit Docs: http://wiki.bukkit.org/Event_API_Reference - Note that the cljminecraft framework for handling events does not use the annotation version of registering events.
+Bukkit Docs: http://wiki.bukkit.org/Event_API_Reference - Note that the cljminecraft framework for handling events does not use the annotations, so is quite different
 
 ## Description
 
