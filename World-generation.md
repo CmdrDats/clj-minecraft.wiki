@@ -88,5 +88,8 @@ There are other functions that work with marks, like `copy`, `cut`, `paste`, `co
 If you want to run a set of actions, but not affect your current point - simply call `fork` with those actions.
 
 ```clojure
-(run-actions ctx (fork (forward 8)) (fork (left 10) (up 5)) (fork (down 5) (left 3)))
+(run-actions ctx 
+  (fork (forward 8)) 
+  (fork (left 10) (up 5)) 
+  (fork (down 5) (left 3)))
 ```
