@@ -11,4 +11,4 @@ Some convenience functions for handling getting config.yml properties
 
 ## Usage
 
-`(get-string plugin "config.path")
+`(get-string plugin "config.path")`
