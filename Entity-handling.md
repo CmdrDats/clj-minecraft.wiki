@@ -1,4 +1,4 @@
-# Recipe management
+# Entity handling
 
 ```clojure
 (:require [cljminecraft.entity :as ent])
