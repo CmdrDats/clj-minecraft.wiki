@@ -8,7 +8,7 @@ Make your way to :
  - [World Generation](wiki/World Generation), [blocks.clj](blob/master/src/cljminecraft/blocks.clj)
  - [Bukkit Utilities](wiki/Bukkit Utilities), [bukkit.clj](blob/master/src/cljminecraft/bukkit.clj)
  - [Recipe management](wiki/Recipe management), [recipes.clj](blob/master/src/cljminecraft/recipes.clj)
- - TODO [Configuration](wiki/Configuration), [config.clj](blob/master/src/cljminecraft/config.clj)
+ - [Configuration](wiki/Configuration), [config.clj](blob/master/src/cljminecraft/config.clj)
  - TODO [Entity handling](wiki/Entity handling), [entity.clj](blob/master/src/cljminecraft/entity.clj)
  - TODO [Plugin Files](wiki/Plugin Files), [files.clj](blob/master/src/cljminecraft/files.clj)
  - TODO [Item functions](wiki/Item functions), [items.clj](blob/master/src/cljminecraft/items.clj)
