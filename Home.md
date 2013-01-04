@@ -10,7 +10,7 @@ Make your way to :
  - [Recipe management](wiki/Recipe management), [recipes.clj](blob/master/src/cljminecraft/recipes.clj)
  - [Configuration](wiki/Configuration), [config.clj](blob/master/src/cljminecraft/config.clj)
  - [Entity handling](wiki/Entity handling), [entity.clj](blob/master/src/cljminecraft/entity.clj)
- - TODO [Plugin Files](wiki/Plugin Files), [files.clj](blob/master/src/cljminecraft/files.clj)
+ - [Plugin Files](wiki/Plugin Files), [files.clj](blob/master/src/cljminecraft/files.clj)
  - TODO [Item functions](wiki/Item functions), [items.clj](blob/master/src/cljminecraft/items.clj)
  - TODO [Player](wiki/Players), [player.clj](blob/master/src/cljminecraft/player.clj)
  - TODO [REPL helpers](wiki/REPL helpers), [repl.clj](blob/master/src/cljminecraft/blocks.clj)
