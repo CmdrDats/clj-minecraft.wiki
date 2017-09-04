@@ -4,7 +4,7 @@
 
 Broadcast a message to all players"
 
-   (broadcast <format> [<args ...>])
+    (broadcast <format> [<args ...>])
 
 ## broadcast-permission
 
@@ -42,7 +42,7 @@ Detach a player from permission handling - clj-minecraft handles this automatica
 
 ## defined-permissions
 
-   (defined-permissions)
+    (defined-permissions)
 
 ## command-permissions
 
